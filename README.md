@@ -38,6 +38,7 @@
 | [0058-length-of-last-word](https://github.com/Satyasri2006/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Satyasri2006/leetcode/tree/master/0125-valid-palindrome) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Satyasri2006/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Satyasri2006/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Trie
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Satyasri2006/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Satyasri2006/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Satyasri2006/leetcode/tree/master/0198-house-robber) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Satyasri2006/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Backtracking
 |  |
 | ------- |
@@ -178,4 +180,8 @@
 | ------- |
 | [0051-n-queens](https://github.com/Satyasri2006/leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Satyasri2006/leetcode/tree/master/0052-n-queens-ii) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Satyasri2006/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->

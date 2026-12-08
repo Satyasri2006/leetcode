@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/Satyasri2006/leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Satyasri2006/leetcode/tree/master/0066-plus-one) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Satyasri2006/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Array
 |  |
 | ------- |
@@ -175,6 +176,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Satyasri2006/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Satyasri2006/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Satyasri2006/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Algorithm X
 |  |
 | ------- |
@@ -184,4 +186,8 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Satyasri2006/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Satyasri2006/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
